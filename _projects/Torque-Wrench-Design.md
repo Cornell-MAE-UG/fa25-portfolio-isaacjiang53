@@ -3,7 +3,7 @@ layout: project
 title: Torque Wrench Design
 description: MAE 3270 Final Design Project
 technologies: [MATLAB, Fusion 360 CAD, ANSYS FEA, Materials Selection, Fracture & Fatigue Analysis]
-image: /assets/images/torque-wrench/final-cad-dimensions.png
+image: /assets/final-cad-dimensions.png
 ---
 
 ## Table of Contents
@@ -46,7 +46,7 @@ The baseline design was an M42 steel handle with L = 16 in, h = 0.45 in and b = 
   <b>Hand Calculation Results (MATLAB)</b>
 </p>
 
-![Baseline hand calculation output]({{ "/assets/images/torque-wrench/baseline-hand-calc.png" | relative_url }}){: class="project-image" style="max-width: 600px; display: block; margin: 0 auto; float: none;"}
+![Baseline hand calculation output]({{ "/assets/baseline-hand-calc.png" | relative_url }}){: class="project-image" style="max-width: 600px; display: block; margin: 0 auto; float: none;"}
 
 The baseline fails two requirements. Its deflection is only **0.421 in**, and its crack-growth safety factor is only **1.06**, because M42 steel has low fracture toughness.
 
@@ -54,10 +54,10 @@ The baseline fails two requirements. Its deflection is only **0.421 in**, and it
   <b>FEM Results (ANSYS)</b>
 </p>
 
-![Baseline FEM total deformation]({{ "/assets/images/torque-wrench/baseline-fem-deformation.png" | relative_url }}){: class="project-image" style="max-width: 100%; display: block; margin: 0 auto; float: none;"}
+![Baseline FEM total deformation]({{ "/assets/baseline-fem-deformation.png" | relative_url }}){: class="project-image" style="max-width: 100%; display: block; margin: 0 auto; float: none;"}
 <p align="center"><i>Total deformation of the baseline design under T = 600 in-lbf (F = 37.5 lbf at L = 16 in), with the drive clamped in its upper 0.4 in.</i></p>
 
-![Baseline FEM normal stress]({{ "/assets/images/torque-wrench/baseline-fem-stress.png" | relative_url }}){: class="project-image" style="max-width: 100%; display: block; margin: 0 auto; float: none;"}
+![Baseline FEM normal stress]({{ "/assets/baseline-fem-stress.png" | relative_url }}){: class="project-image" style="max-width: 100%; display: block; margin: 0 auto; float: none;"}
 <p align="center"><i>Normal stress along the handle axis (σ<sub>z</sub>) for the baseline design, with probe values near the drive.</i></p>
 
 | | Hand Calculation | FEM | % Difference |
@@ -104,7 +104,7 @@ I iterated the dimensions in MATLAB using these steps:
 
 Final dimensions: **L = 22 in** (drive center to load point), **h = 0.45 in** (in-plane width), **b = 1.0 in** (thickness).
 
-![Final hand calculation output]({{ "/assets/images/torque-wrench/final-hand-calc.png" | relative_url }}){: class="project-image" style="max-width: 600px; display: block; margin: 0 auto; float: none;"}
+![Final hand calculation output]({{ "/assets/final-hand-calc.png" | relative_url }}){: class="project-image" style="max-width: 600px; display: block; margin: 0 auto; float: none;"}
 
 | Requirement | Baseline | My Design | Required |
 | :--- | :--- | :--- | :--- |
@@ -120,11 +120,11 @@ Final dimensions: **L = 22 in** (drive center to load point), **h = 0.45 in** (i
   <b>CAD Model (Fusion 360)</b>
 </p>
 
-![Final CAD with dimensions]({{ "/assets/images/torque-wrench/final-cad-dimensions.png" | relative_url }}){: class="project-image" style="max-width: 100%; display: block; margin: 0 auto; float: none;"}
+![Final CAD with dimensions]({{ "/assets/final-cad-dimensions.png" | relative_url }}){: class="project-image" style="max-width: 100%; display: block; margin: 0 auto; float: none;"}
 
 <div markdown="1">
-  ![Handle cross section]({{ "/assets/images/torque-wrench/final-cad-bottom-view.png" | relative_url }}){: class="inline-image-l" style="width: 45%;"}
-  ![Drive placement]({{ "/assets/images/torque-wrench/final-cad-back-view.png" | relative_url }}){: class="inline-image-r" style="width: 45%;"}
+  ![Handle cross section]({{ "/assets/final-cad-bottom-view.png" | relative_url }}){: class="inline-image-l" style="width: 45%;"}
+  ![Drive placement]({{ "/assets/final-cad-back-view.png" | relative_url }}){: class="inline-image-r" style="width: 45%;"}
 </div>
 <div style="clear: both;"></div>
 <p align="center"><i>Left: handle cross section (h = 0.45 in, b = 1.00 in). Right: 3/8 in square drive placement on the handle.</i></p>
@@ -133,7 +133,7 @@ Final dimensions: **L = 22 in** (drive center to load point), **h = 0.45 in** (i
   <b>Loads and Boundary Conditions (ANSYS)</b>
 </p>
 
-![Loads and boundary conditions]({{ "/assets/images/torque-wrench/final-fem-loads-bcs.png" | relative_url }}){: class="project-image" style="max-width: 100%; display: block; margin: 0 auto; float: none;"}
+![Loads and boundary conditions]({{ "/assets/final-fem-loads-bcs.png" | relative_url }}){: class="project-image" style="max-width: 100%; display: block; margin: 0 auto; float: none;"}
 
 * **A:** Fixed displacement (zero in all directions) on the upper 0.4 in of the drive.
 * **B:** 27.273 lbf in the +X direction (in the plane of rotation, perpendicular to the handle) on the end face, 22 in from the drive. This gives T = 600 in-lbf.
@@ -142,12 +142,12 @@ Final dimensions: **L = 22 in** (drive center to load point), **h = 0.45 in** (i
   <b>FEM Results</b>
 </p>
 
-![Final FEM normal stress]({{ "/assets/images/torque-wrench/final-fem-stress.png" | relative_url }}){: class="project-image" style="max-width: 100%; display: block; margin: 0 auto; float: none;"}
-![Final FEM normal stress probes]({{ "/assets/images/torque-wrench/final-fem-stress-1.png" | relative_url }}){: class="project-image" style="max-width: 100%; display: block; margin: 0 auto; float: none;"}
-![Final FEM normal stress near drive]({{ "/assets/images/torque-wrench/final-fem-stress-2.png" | relative_url }}){: class="project-image" style="max-width: 100%; display: block; margin: 0 auto; float: none;"}
+![Final FEM normal stress]({{ "/assets/final-fem-stress.png" | relative_url }}){: class="project-image" style="max-width: 100%; display: block; margin: 0 auto; float: none;"}
+![Final FEM normal stress probes]({{ "/assets/final-fem-stress-1.png" | relative_url }}){: class="project-image" style="max-width: 100%; display: block; margin: 0 auto; float: none;"}
+![Final FEM normal stress near drive]({{ "/assets/final-fem-stress-2.png" | relative_url }}){: class="project-image" style="max-width: 100%; display: block; margin: 0 auto; float: none;"}
 <p align="center"><i>Normal stress along the handle axis (σ<sub>z</sub>), with probe values near the drive.</i></p>
 
-![Final FEM total deformation]({{ "/assets/images/torque-wrench/final-fem-deformation.png" | relative_url }}){: class="project-image" style="max-width: 100%; display: block; margin: 0 auto; float: none;"}
+![Final FEM total deformation]({{ "/assets/final-fem-deformation.png" | relative_url }}){: class="project-image" style="max-width: 100%; display: block; margin: 0 auto; float: none;"}
 <p align="center"><i>Total deformation of the final design under T = 600 in-lbf.</i></p>
 
 | | Hand Calculation | FEM | % Difference |
